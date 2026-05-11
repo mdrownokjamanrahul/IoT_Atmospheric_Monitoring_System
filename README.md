@@ -16,16 +16,6 @@ The data is transmitted in real-time to the **Blynk IoT Cloud platform** using W
 ---
 
 
-##  Online Simulation (Wokwi)
-
-You can run and test this project online using the Wokwi simulator:
-
- **Wokwi Simulation Link:**  
-https://wokwi.com/projects/455284507555137537
-
-> Note: Click the link and press the **Run ** button to start the simulation.
-
----
 
 ##  Hardware Components
 
