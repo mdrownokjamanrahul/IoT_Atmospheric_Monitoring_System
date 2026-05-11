@@ -69,7 +69,7 @@ The data is transmitted in real-time to the **Blynk IoT Cloud platform** using W
 ##  MicroPython Code
 
 ```python
-'''Copyright (c) 2026 Kritish Mohapatra'''
+'''Copyright (c) 2026 MD ROWNOK JAMAN RAHUL'''
 
 import network
 from machine import SoftI2C, Pin
@@ -78,8 +78,8 @@ from time import sleep
 from bmp180 import BMP180
 
 # WiFi
-wifissid = "Wokwi-GUEST"
-wifipass = ""
+wifissid = "Rahul"
+wifipass = "111222333"
 
 # Blynk Token
 auth = "YOUR_BLYNK_AUTH_TOKEN"
