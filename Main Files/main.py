@@ -8,8 +8,8 @@ from time import sleep
 from bmp180 import BMP180
 
 # -------- WiFi --------
-wifissid = "Rahul"
-wifipass = "111222333"
+wifissid = "Your Wifi SSID"
+wifipass = "Your Wifi password"
 
 # -------- Blynk Token --------
 auth = "dashboard-token"
